@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">Logistics System</title>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1f72d2"/><stop offset="1" stop-color="#13b7aa"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="152" height="152" rx="42" fill="#102544"/>
+  <path d="M37 110c18-1 22-29 40-30 17-1 18 21 36 20 9-1 13-7 19-17" fill="none" stroke="#58d8ca" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 15"/>
+  <path d="M35 83h47l12 15v20H35z" fill="#f7fbff"/>
+  <path d="M82 88h15l14 17v13H82z" fill="#48c9bd"/>
+  <path d="M87 92h9l9 11H87z" fill="#d9f3f5"/>
+  <circle cx="53" cy="120" r="8" fill="#102544" stroke="#fff" stroke-width="4"/>
+  <circle cx="96" cy="120" r="8" fill="#102544" stroke="#fff" stroke-width="4"/>
+  <circle cx="127" cy="58" r="20" fill="url(#brand)"/>
+  <circle cx="127" cy="58" r="6" fill="#fff"/>
+  <text x="184" y="75" fill="#102544" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="750" letter-spacing="-1.2">LOGISTICS</text>
+  <text x="186" y="119" fill="#55708f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="4">SYSTEM</text>
+  <rect x="187" y="132" width="118" height="5" rx="3" fill="url(#brand)"/>
+</svg>
